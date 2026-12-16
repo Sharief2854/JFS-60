@@ -11,7 +11,8 @@
     display: flex;
     justify-content: center;
     gap: 50px;
-    flex-wrap: wrap-reverse;
+    flex-wrap: wrap;
+    background-color: green;
 }
 
 nav{
@@ -19,6 +20,7 @@ nav{
     /* background-color: red; */
     align-items: center;
     justify-content: space-between;
+    background-color: red;
 }
 
 .links{
@@ -62,4 +64,42 @@ nav{
     align-items: center;
     border-radius: 50%;
     font-size: 25px;
+}
+
+.menu{
+    display: none;
+}
+
+.container-2{
+    display: flex;
+    gap: 10px;
+
+}
+
+.item{
+    background-color: green;
+    flex-grow: 1;
+}
+
+
+
+
+
+
+
+
+
+@media (max-width:900px) {
+    .menu{
+        display: block;
+    }
+    .links{
+        display: none;
+    }
+}
+
+@media (max-width:600px) {
+    .container-2{
+        flex-direction: column;
+    }
 }
